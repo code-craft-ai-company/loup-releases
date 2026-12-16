@@ -1,4 +1,5 @@
 # Loup Lite — official toolchain builds
+**Support Loup Development:** Loup is an independent programming language built for agentic debugging and native MCP workflows. We are currently raising **$[Goal Amount]** to fund **[Key Milestone, e.g., v1.32 standard library expansion & multi-platform CI]**. If Loup saves you time or you want to support independent developer tooling, [contribute or share our GoFundMe campaign](https://www.gofundme.com/f/support-code-craft-ai-development).
 
 **Loup** (*Language of Unusual Portability | Power*) is a strongly typed language for
 scripting, automation, code generation and embedded templating, with a
